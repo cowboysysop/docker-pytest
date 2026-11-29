@@ -1,5 +1,5 @@
-grpcio==1.84.0
-grpcio_health_checking==1.84.0
+grpcio==1.85.4
+grpcio_health_checking==1.85.4
 mariadb==1.1.15
 mcp==1.30.0
 psycopg2==2.9.13
