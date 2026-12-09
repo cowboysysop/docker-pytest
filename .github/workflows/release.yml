@@ -64,6 +64,8 @@ jobs:
           push: true
           tags: ${{ steps.metadata.outputs.tags }}
           labels: ${{ steps.metadata.outputs.labels }}
+          provenance: mode=max
+          sbom: true
 
       - name: Install Cosign
         uses: sigstore/cosign-installer@v3.10.1
